@@ -1,0 +1,6 @@
+path: D:/Users/30266/Desktop/数据集大全/seg
+train: train/images
+val: val/images
+test: test/images
+nc: 6
+names: ['brow-egg-dirty', 'brown-egg', 'brown-egg-crack', 'white-egg', 'white-egg-crack', 'white-egg-dirty']
